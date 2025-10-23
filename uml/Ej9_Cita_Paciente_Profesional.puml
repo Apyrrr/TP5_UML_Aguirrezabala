@@ -1,0 +1,7 @@
+@startuml
+class CitaMedica
+class Paciente
+class Profesional
+CitaMedica --> Paciente
+CitaMedica --> Profesional
+@enduml

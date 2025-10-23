@@ -1,0 +1,7 @@
+@startuml
+class CuentaBancaria
+class ClaveSeguridad
+class TitularCB
+CuentaBancaria *-- ClaveSeguridad
+CuentaBancaria <--> TitularCB
+@enduml

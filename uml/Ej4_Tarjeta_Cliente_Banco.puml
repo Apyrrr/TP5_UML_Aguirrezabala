@@ -1,0 +1,7 @@
+@startuml
+class TarjetaDeCredito
+class Cliente
+class Banco
+TarjetaDeCredito <--> Cliente
+TarjetaDeCredito o-- Banco
+@enduml

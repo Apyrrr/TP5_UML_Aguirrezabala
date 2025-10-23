@@ -1,0 +1,7 @@
+@startuml
+class Celular
+class Bateria
+class UsuarioCel
+Celular o-- Bateria
+Celular <--> UsuarioCel
+@enduml

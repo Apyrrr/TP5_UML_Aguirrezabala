@@ -1,0 +1,7 @@
+@startuml
+class Vehiculo
+class Motor
+class Conductor
+Vehiculo o-- Motor
+Vehiculo <--> Conductor
+@enduml

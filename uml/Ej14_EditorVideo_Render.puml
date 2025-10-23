@@ -1,0 +1,5 @@
+@startuml
+class EditorVideo
+class Render
+EditorVideo ..> Render : crea
+@enduml

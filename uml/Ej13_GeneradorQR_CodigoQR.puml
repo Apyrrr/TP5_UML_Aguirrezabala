@@ -1,0 +1,5 @@
+@startuml
+class GeneradorQR
+class CodigoQR
+GeneradorQR ..> CodigoQR : crea
+@enduml

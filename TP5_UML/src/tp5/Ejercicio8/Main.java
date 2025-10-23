@@ -1,0 +1,14 @@
+package tp5.Ejercicio8;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Usuario usuario = new Usuario("Akier Aguirrezabala", "akieraguirrezabala@gmail.com");
+        Documento doc = new Documento("Contrato", "Contenido del contrato...", "aaa123", "2025-10-10", usuario);
+
+        System.out.println("Documento: " + doc.getTitulo());
+        System.out.println("Usuario de la firma: " + doc.getFirma().getUsuario().getNombre());
+        System.out.println("Hash de firma: " + doc.getFirma().getCodigoHash());
+
+    }
+}

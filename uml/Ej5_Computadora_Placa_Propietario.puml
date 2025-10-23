@@ -1,0 +1,7 @@
+@startuml
+class Computadora
+class PlacaMadre
+class Propietario
+Computadora *-- PlacaMadre
+Computadora <--> Propietario
+@enduml

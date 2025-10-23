@@ -1,0 +1,7 @@
+@startuml
+class Reserva
+class ClienteR
+class Mesa
+Reserva --> ClienteR
+Reserva --> Mesa
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+class Documento
+class FirmaDigital
+class Usuario
+Documento *-- FirmaDigital
+FirmaDigital o-- Usuario
+@enduml

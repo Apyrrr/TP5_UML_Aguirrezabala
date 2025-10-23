@@ -1,0 +1,5 @@
+@startuml
+class Reproductor
+class Cancion
+Reproductor ..> Cancion : usa
+@enduml
